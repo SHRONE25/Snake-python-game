@@ -146,14 +146,9 @@ def PlayGame():
                         # snake_y = -10
                         velocity_x = 0
                         velocity_y = -snake_y
-                    if event.key == pygame.K_i:
-                        snk_lenght += 2
-                    if event.key==pygame.K_p:
-                        score+=10
-                    if event.key == pygame.K_v:
-                        fps+= 10
-                    if event.key == pygame.K_a:
-                        fps-= 10
+                    elif event.key == pygame.K_a:
+                        velocity_x+=10
+
 
             x1 += velocity_x
             y1 += velocity_y
